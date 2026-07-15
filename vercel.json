@@ -8,11 +8,7 @@
   ],
   "routes": [
     {
-      "src": "/api/(.*)",
-      "dest": "/api/$1"
-    },
-    {
-      "src": "/(.*)",
+      "src": "/api/bot",
       "dest": "/api/bot.js"
     }
   ]
