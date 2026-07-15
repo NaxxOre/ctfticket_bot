@@ -1,0 +1,16 @@
+{
+  "name": "ctf-ticket-bot",
+  "version": "1.0.0",
+  "description": "Telegram ticket bot for CTF events",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "grammy": "^1.21.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
