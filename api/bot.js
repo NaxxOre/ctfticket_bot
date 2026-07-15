@@ -1,4 +1,4 @@
-const { getBot } = require("./index");
+const { getBot } = require("./bot-logic");
 
 module.exports = async (req, res) => {
   if (req.method === "GET") {
