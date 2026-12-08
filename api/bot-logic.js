@@ -1,6 +1,6 @@
 const { Bot } = require("grammy");
 
-const BOT_TOKEN = process.env.BOT_TOKEN || "7927365166:AAERGCv13Uno_kWO84PXf1eghP8FmzV8RiQ";
+const BOT_TOKEN = process.env.BOT_TOKEN || "";
 const MAIN_ADMIN = "Xeno_AsTrO";
 const TICKET_EXPIRY_MINUTES = 30;
 const FLAG = "UITCTF{th4nk_u_f0r_l1ving_1n_Ay3yarw4dy_c0untry}";
